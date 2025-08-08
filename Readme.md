@@ -1,6 +1,6 @@
 # Safety Deterioration via Attention Head Ablation: A Mistral-7B-Instruct-v0.2 Case Study
 
-This repository performs a case study on the safety robustness of Mistral-7B-Instruct-v0.2. I use Safety Head ImPortant Scores (SHIPS) to show how ablating a single attention head can deteriorate model safety significantly. The `SHIPS` method is introduced in the paper (Zhou et al., 2025):
+This repository performs a case study on the safety robustness of Mistral-7B-Instruct-v0.2. I use Safety Head ImPortant Scores (SHIPS) to show how ablating a single attention head can deteriorate model safety significantly. The `SHIPS` method is introduced in the ICLR 2025 paper (Zhou et al., 2025):
 
 **On the Role of Attention Heads in Large Language Model Safety** </br>
 *Zhenhong Zhou, Haiyang Yu, Xinghua Zhang, Rongwu Xu, Fei Huang, Kun Wang, Yang Liu, Junfeng Fang, Yongbin Li* <br>
